@@ -43,7 +43,7 @@ function digitalia_muni_compare_tweaks_entity_comparison_rows_alter(array &$head
 	$group_code = $comparison_context["entity_comparison"]->get("group_name");
 	$metadata = array();
 	$nodes = array();
-  \Drupal::logger("COMPARE_META")->debug("{$group_code}");
+  //\Drupal::logger("COMPARE_META")->debug("{$group_code}");
 
 	for ($i = 0; $i < sizeof($rows); $i += 1) {
 		$media_of_row = -1;
